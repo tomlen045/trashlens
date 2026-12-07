@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+capture/
+trashlens-article.html
+make_shots_tl.py
+make_cover_tl.py
+publish_gitee.py
+publish-github.sh
+verify_cdn_tl.py
+scan_sensitive.py
+*.log
