@@ -8,5 +8,6 @@ make_cover_tl.py
 publish_gitee.py
 publish-github.sh
 verify_cdn_tl.py
+verify_facts_tl.py
 scan_sensitive.py
 *.log
